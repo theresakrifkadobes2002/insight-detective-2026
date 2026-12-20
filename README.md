@@ -1,0 +1,1 @@
+# insight-detective-2026
